@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="Spotify-clone.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" type="image/png" href="assets/favicon.svg">
+</head>
+
+<body class="bg-black">
+    <!-- <header>
+        <nav class="flex">
+            <div class="logo flex">
+                <img class="invert spotify" src="assets/logo.svg" alt="Spotifylogo">
+                <img class="invert home-search" src="assets/home.svg" alt="Home">
+                <span class="Searchbar">
+                    <img class="invert search" src="assets/search.svg" alt="Search">
+                    <input type="search" placeholder="Want do you want to play?">
+                    <img class="invert Browse ImgScale" src="assets/playlist.svg" alt="Library">
+                </span>
+            </div>
+            <div class="btn">
+                <ul class="flex">
+                    <li><button>Premium</button></li>
+                    <li><button>Support</button></li>
+                    <li class="download"><button>Download</button></li>
+
+                    <li class="flex"><img class="invert" src="assets/download-circular-button.png"
+                            alt="download"><button class="install-signup">Install
+                            App</button></li>
+                    <li><button class="install-signup">Sign up</button></li>
+                    <li><button class="login">Log in</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header> -->
+    <div class="container flex">
+        <div class="leftbox">
+            <div class="home bg-grey p-1">
+                <div class="logo2">
+                    <img class="invert" src="assets/logo2.svg" alt="Spotify">
+                </div>
+                <ul>
+                    <li><img class="invert" src="assets/home.svg" alt="Home">Home</li>
+                    <li><img class="invert" src="assets/search.svg" alt="Search">Search</li>
+                </ul>
+            </div>
+            <div class="library flex bg-grey p-1">
+                <div class="heading flex">
+                    <img class="invert" src="assets/playlist.svg" alt="Library">
+                    <h2>Your Library</h2>
+                </div>
+                <div class="create flex">
+                    <div class="SongsList">
+                        <!-- <div class="Song flex">
+                            <img class="Songbanner" src="assets/ab67616d00001e027b5fd77735d2fa9cc7e982df.jpeg"
+                                alt="SongImage">
+                            <div class="SongInfo flex">
+                                <h4>Happy Hits!</h4>
+                                <p>This is best song</p>
+                            </div>
+                            <img class="ImgScale Playbtn" src="assets/PlayPause.svg" alt="play">
+                        </div> -->
+                        <!-- <div class="Song flex">
+                            <img class="Songbanner" src="assets/ab67616d00001e027b5fd77735d2fa9cc7e982df.jpeg"
+                                alt="SongImage">
+                            <div class="SongInfo flex">
+                                <h4>Happy Hits!</h4>
+                                <p>This is best song</p>
+                            </div>
+                            <img class="ImgScale Playbtn" src="assets/PlayPause.svg" alt="play">
+                        </div> -->
+                    </div>
+                    <div class="createPlaylist flex">
+                        <h4>Create your first playlist</h4>
+                        <p>It's easy, we'll help you</p>
+                        <span>
+                            <button>Create playlist</button>
+                        </span>
+                    </div>
+                    <div class="createPlaylist flex">
+                        <h4>Let’s find some podcasts to follow</h4>
+                        <p>We’ll keep you updated on new episodes</p>
+                        <span>
+                            <button>Browse podcasts</button>
+                        </span>
+                    </div>
+                </div>
+                <div class="leftfooter flex">
+                    <div class="foot flex">
+
+                        <div>
+                            <a href="https://www.spotify.com/in-en/legal/">
+                                <span>Legal</span>
+                            </a>
+                            <a href="https://www.spotify.com/in-en/safetyandprivacy/">
+                                <span>Safety & Privacy Center</span>
+                            </a>
+                            <a href="https://www.spotify.com/in-en/legal/privacy-policy/">
+                                <span>Privacy Policy</span>
+                            </a>
+                            <a href="https://www.spotify.com/in-en/legal/cookies-policy/">
+                                <span>Cookies</span>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">
+                                <span>About Ads</span>
+                            </a>
+                            <a href="https://www.spotify.com/in-en/accessibility/">
+                                <span>Accessibility</span>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.spotify.com/legal/cookies-policy/" target="_blank" rel="noopener">
+                                <span class="Cookies">Cookies</span>
+                            </a>
+                        </div>
+                    </div>
+                    <button>
+                        <img class="invert" src="assets/footer.svg" alt="earth">English</button>
+                </div>
+            </div>
+        </div>
+        <div class="rightbox bg-grey">
+            <div class="header">
+                <div class="nav flex">
+                    <div class="arrow flex">
+                        <div class="hemburger">
+                            <img class="Menu" src="assets/hemburger.png.png" alt="Menu">
+                        </div>
+                        <img class="invert" src="assets/leftarrow.svg" alt="back">
+                        <img class="invert" src="assets/rightarrow.svg" alt="forward">
+                    </div>
+                    <div class="btn2">
+                        <button class="sign2">Sign up</button>
+                        <button class="login login2">Log in</button>
+                    </div>
+                </div>
+            </div>
+            <div data-folder="CS" class="SpotifyPlaylists">
+                <div class="PlaylistHead flex">
+                    <h2>Spotify Playlists</h2>
+                    <button>Show all</button>
+                </div>
+                <div data-folder="All" class="containCard">
+                    <div class="cardcontainer flex">
+                        <img class="Scroll scroll-left invert" src="assets/leftarrow.svg" alt="back">
+                        <img class="Scroll scroll-right invert" src="assets/rightarrow.svg" alt="forward">
+                        <!-- <div data-folder="" class="card flex">
+                            <div class="play">
+                                <img src="assets/playbutton.svg" alt="playbutton">
+                            </div>
+                            <img src="assets/ab67616d00001e027b5fd77735d2fa9cc7e982df.jpeg" alt="">
+                            <div class="cardtext">
+                                <h3>Happy Hits!</h3>
+                                <p>Hits to boost your mood and fill you with happiness!</p>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+                <!-- <div data-folder="NCS" class="containCard">
+                    <div class="cardcontainer flex">
+                        <img class="Scroll scroll-left invert" src="assets/leftarrow.svg" alt="back">
+                        <img class="Scroll scroll-right invert" src="assets/rightarrow.svg" alt="forward">
+                        <div class="card flex">
+                            <div class="play">
+                                <img src="assets/playbutton.svg" alt="playbutton">
+                            </div>
+                            <img src="assets/ab67616d00001e027b5fd77735d2fa9cc7e982df.jpeg" alt="">
+                            <div class="cardtext">
+                                <h3>Happy Hits!</h3>
+                                <p>Hits to boost your mood and fill you with happiness!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-folder="CS" class="containCard">
+                    <div class="cardcontainer flex">
+                        <img class="Scroll scroll-left invert" src="assets/leftarrow.svg" alt="back">
+                        <img class="Scroll scroll-right invert" src="assets/rightarrow.svg" alt="forward">
+                        <div class="card flex">
+                            <div class="play">
+                                <img src="assets/playbutton.svg" alt="playbutton">
+                            </div>
+                            <img src="assets/ab67616d00001e027b5fd77735d2fa9cc7e982df.jpeg" alt="">
+                            <div class="cardtext">
+                                <h3>Happy Hits!</h3>
+                                <p>Hits to boost your mood and fill you with happiness!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+            <div class="SongBar flex">
+                <div class="SongBar-Info flex">
+                    <div class="CurrentSong">Play - Song</div>
+                    <div class="playbtns">
+                        <img class="invert ImgScale" id="Skipbackward" src="assets/Skipbackward.svg" alt="Skipbackward">
+                        <img id="PlaybyBar" tabindex="0" id="Skipforward" class="invert ImgScale"
+                            src="assets/PlayPause.svg" alt="PlayPause">
+                        <img id="Skipforward" class="invert ImgScale" src="assets/Skipforward.svg" alt="Skipforward">
+                    </div>
+                    <div class="VolTime flex">
+                        <div class="Vol-btn">
+                            <img class="volSvg
+                            " src="assets/volume.svg" alt="volume">
+                            <input type="range" id="volume">
+                        </div>
+                        <div class="Songtime">00:00 \ 00:00</div>
+                    </div>
+                </div>
+                <div class="Seekbar">
+                    <div class="Circle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="Spotify-clone.js"></script>
+</body>
+
+</html>
